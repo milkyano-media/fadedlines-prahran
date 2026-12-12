@@ -339,7 +339,7 @@ const ThankYouPage = () => {
               <div className='flex flex-col gap-2'>
                 <h3 className='text-sm md:text-xl'>Fadedlines Barbershop</h3>
                 <p className='text-xs font-light text-stone-600'>
-                  55 Portman Street, Oakleigh, VIC 3166
+                  55 Portman Street, Prahran, VIC 3166
                 </p>
               </div>
               <Button className='rounded-lg bg-black text-white hover:bg-stone-800'>

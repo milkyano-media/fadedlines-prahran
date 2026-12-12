@@ -253,7 +253,7 @@ const WebFooter: React.FC = () => {
                     target="_blank"
                     className="hover:text-black"
                   >
-                    55 PORTMAN ST; OAKLEIGH VIC 3166; AUSTRALIA
+                    55 PORTMAN ST; PRAHRAN VIC 3166; AUSTRALIA
                   </Link>
                 </li>
               </ul>

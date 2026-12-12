@@ -95,7 +95,7 @@ export default function AboutUs() {
             <h2 className="text-black">AWARD WINNING</h2>
             <h2>BARBERSHOP</h2>
             <sub className="mt-6">
-              55 PORTMAN ST; OAKLEIGH VIC 3166; AUSTRALIA
+              55 PORTMAN ST; PRAHRAN VIC 3166; AUSTRALIA
             </sub>
           </div>
 
